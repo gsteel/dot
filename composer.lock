@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b5047c5a3af60787a119719c5d426d6e",
+    "content-hash": "b6780e2f2d7dc76f9b5e5a3346b6a4ae",
     "packages": [],
     "packages-dev": [
         {
@@ -5121,16 +5121,16 @@
         },
         {
             "name": "vimeo/psalm",
-            "version": "6.22.0",
+            "version": "6.23.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/vimeo/psalm.git",
-                "reference": "9466be608a27921d637c5c743d73574926c65bee"
+                "reference": "3cf06aee608c504994dddf68928a756876987da5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vimeo/psalm/zipball/9466be608a27921d637c5c743d73574926c65bee",
-                "reference": "9466be608a27921d637c5c743d73574926c65bee",
+                "url": "https://api.github.com/repos/vimeo/psalm/zipball/3cf06aee608c504994dddf68928a756876987da5",
+                "reference": "3cf06aee608c504994dddf68928a756876987da5",
                 "shasum": ""
             },
             "require": {
@@ -5175,7 +5175,7 @@
                 "php-parallel-lint/php-parallel-lint": "^1.2",
                 "phpstan/phpdoc-parser": "^1.6",
                 "phpunit/phpunit": "^9.6",
-                "psalm/plugin-mockery": "^1.1",
+                "psalm/plugin-mockery": "^1.1 <1.4",
                 "psalm/plugin-phpunit": "^0.19",
                 "slevomat/coding-standard": "^8.4",
                 "squizlabs/php_codesniffer": "^3.6",
@@ -5235,8 +5235,8 @@
                 "issues": "https://github.com/vimeo/psalm/issues",
                 "source": "https://github.com/vimeo/psalm"
             },
-            "time": "2026-12-23T17:32:28+00:00",
-            "published-time": "2026-12-23T18:30:10+00:00"
+            "time": "2026-12-26T23:04:48+00:00",
+            "published-time": "2026-12-27T00:44:04+00:00"
         },
         {
             "name": "webmozart/assert",
