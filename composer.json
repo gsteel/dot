@@ -39,7 +39,7 @@
         "doctrine/coding-standard": "^14.0.0",
         "phpunit/phpunit": "^12.5.52",
         "psalm/plugin-phpunit": "^0.22.2",
-        "squizlabs/php_codesniffer": "^4.0.4",
+        "squizlabs/php_codesniffer": "^4.0.5",
         "vimeo/psalm": "^6.24.0"
     },
     "autoload": {
